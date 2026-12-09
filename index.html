@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a web development student.">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Hello, I'm <span>Sandesh Acharya</span></h1>
+                <h2>Web Developer</h2>
+                <p>
+                    Welcome to my personal portfolio.
+                    I am passionate about web development
+                    and creating beautiful websites.
+                </p>
+                <a href="#contact" class="btn">Contact Me</a>
+                <a href="#projects" class="btn btn-outline">View Projects</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="photo.jpg"
+                     alt="My profile photo">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                I am a student interested in web development
+                and programming. I enjoy learning HTML, CSS,
+                JavaScript and modern web technologies.
+                My goal is to become a professional web developer.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2>My Skills</h2>
+
+            <div class="skills-container">
+                <article class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>Web page structure</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>Web page styling</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Interactive websites</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Python</h3>
+                    <p>Programming</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+
+            <div class="projects-container">
+                <article class="project-card">
+                    <img src="https://placehold.co/400x220/172554/ffffff?text=Project+1" alt="Project 1 preview">
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>A responsive personal website built with HTML, CSS and JavaScript.</p>
+                        <a href="https://github.com/your-username/your-repo" target="_blank" rel="noopener">View on GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://placehold.co/400x220/2563eb/ffffff?text=Project+2" alt="Project 2 preview">
+                    <div class="project-info">
+                        <h3>Full Stack Project
+                        </h3>
+                        <p>Full Stack Project using React and Node.js.</p>
+                        <a href="https://github.com/sandeshacharya35/my-fullstack-project" target="_blank" rel="noopener">View on GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://placehold.co/400x220/1e40af/ffffff?text=Project+3" alt="Project 3 preview">
+                    <div class="project-info">
+                        <h3>Platformer Game</h3>
+                        <p>A simple platformer game written in Python.</p>
+                        <a href="https://github.com/sandeshacharya35/PLATFORMER" target="_blank" rel="noopener">View on GitHub</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm" class="contact-form" novalidate>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="formStatus" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Sandesh Acharya. All rights reserved.</p>
+        <p>
+            <a href="https://github.com/sandeshacharya35" target="_blank" rel="noopener">GitHub</a> |
+            <a href="https://www.linkedin.com/in/sandeshacharya35" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
